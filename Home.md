@@ -1,1 +1,1 @@
-策划
+[策划](https://github.com/zephyr1125/MyUniversity/wiki/%E7%AD%96%E5%88%92)
