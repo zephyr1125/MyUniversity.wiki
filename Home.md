@@ -1,1 +1,1 @@
-Welcome to the MyUniversity wiki!
+策划
